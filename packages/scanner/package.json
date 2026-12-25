@@ -13,11 +13,11 @@
     "bench": "tsx benchmark/run.ts"
   },
   "dependencies": {
-    "@babel/parser": "^8.1.0"
+    "@babel/parser": "^8.1.9"
   },
   "devDependencies": {
-    "@babel/types": "^8.1.0",
-    "@types/node": "^26.6.6",
-    "tsx": "^4.23.15"
+    "@babel/types": "^8.1.8",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16"
   }
 }
